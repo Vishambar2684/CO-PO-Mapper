@@ -1,0 +1,802 @@
+[
+  {
+    "po_id": "PO1",
+    "po_statement": "PO 1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialisation for the solution of complex engineering problems.",
+    "c_no": "1.2",
+    "competency": "Demonstrate competence in mathematical modelling",
+    "pi_no": "1.2.1",
+    "pi_statement": "Apply the knowledge of discrete structures, linear algebra, statistics and numerical techniques to solve problems"
+  },
+  {
+    "po_id": "PO1",
+    "po_statement": "PO 1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialisation for the solution of complex engineering problems.",
+    "c_no": "1.2",
+    "competency": "Demonstrate competence in mathematical modelling",
+    "pi_no": "1.2.2",
+    "pi_statement": "Apply the concepts of probability, statistics and queuing theory in modeling of computer-based system, data and network protocols."
+  },
+  {
+    "po_id": "PO1",
+    "po_statement": "PO 1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialisation for the solution of complex engineering problems.",
+    "c_no": "1.5",
+    "competency": "Demonstrate competence in basic sciences",
+    "pi_no": "1.5.1",
+    "pi_statement": "Apply laws of natural science to an engineering problem"
+  },
+  {
+    "po_id": "PO1",
+    "po_statement": "PO 1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialisation for the solution of complex engineering problems.",
+    "c_no": "1.6",
+    "competency": "Demonstrate competence in engineering fundamentals",
+    "pi_no": "1.6.1",
+    "pi_statement": "Apply engineering fundamentals"
+  },
+  {
+    "po_id": "PO1",
+    "po_statement": "PO 1: Engineering knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialisation for the solution of complex engineering problems.",
+    "c_no": "1.7",
+    "competency": "Demonstrate competence in specialized engineering knowledge to the program",
+    "pi_no": "1.7.1",
+    "pi_statement": "Apply theory and principles of computer science and engineering to solve an engineering problem"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.1",
+    "competency": "Demonstrate an ability to identify and formulate complex engineering problem",
+    "pi_no": "2.5.1",
+    "pi_statement": "Evaluate problem statements and identifies objectives"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.1",
+    "competency": "Demonstrate an ability to identify and formulate complex engineering problem",
+    "pi_no": "2.5.2",
+    "pi_statement": "Identify processes/modules/algorithms of a computer-based system and parameters to solve a problem"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.1",
+    "competency": "Demonstrate an ability to identify and formulate complex engineering problem",
+    "pi_no": "2.5.3",
+    "pi_statement": "Identify mathematical algorithmic knowledge that applies to a given problem"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.6",
+    "competency": "Demonstrate an ability to formulate a solution plan and methodology for an engineering problem",
+    "pi_no": "2.6.1",
+    "pi_statement": "Reframe the computer-based system into interconnected subsystems"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.6",
+    "competency": "Demonstrate an ability to formulate a solution plan and methodology for an engineering problem",
+    "pi_no": "2.6.2",
+    "pi_statement": "Identify functionalities and computing resources."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.6",
+    "competency": "Demonstrate an ability to formulate a solution plan and methodology for an engineering problem",
+    "pi_no": "2.6.3",
+    "pi_statement": "Identify existing solution/methods to solve the problem, including forming justified approximations and assumptions."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.6",
+    "competency": "Demonstrate an ability to formulate a solution plan and methodology for an engineering problem",
+    "pi_no": "2.6.4",
+    "pi_statement": "Compare and contrast alternative solution/methods to select the best methods."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.6",
+    "competency": "Demonstrate an ability to formulate a solution plan and methodology for an engineering problem",
+    "pi_no": "2.6.5",
+    "pi_statement": "Compare and contrast alternative solution processes to select the best process"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.7",
+    "competency": "Demonstrate an ability to formulate and interpret a model",
+    "pi_no": "2.7.1",
+    "pi_statement": "Able to apply computer engineering principles to formulate modules of a system with required applicability and performance."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.7",
+    "competency": "Demonstrate an ability to formulate and interpret a model",
+    "pi_no": "2.7.2",
+    "pi_statement": "Identify design constraints for required performance criteria"
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.1",
+    "pi_statement": "Applies engineering mathematics to implement the solution."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.2",
+    "pi_statement": "Analyze and interpret the results using contemporary tools."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.3",
+    "pi_statement": "Identify the limitations of the solution and sources/causes."
+  },
+  {
+    "po_id": "PO2",
+    "po_statement": "PO 2: Problem analysis: Identify, formulate, research literature, and analyse complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.4",
+    "pi_statement": "Arrive at conclusions with respect to the objectives."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.5",
+    "competency": "Demonstrate an ability to define a complex/ open-ended problem in engineering terms",
+    "pi_no": "3.5.1",
+    "pi_statement": "Able to define a precise problem statement with objectives and scope."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.5",
+    "competency": "Demonstrate an ability to define a complex/ open-ended problem in engineering terms",
+    "pi_no": "3.5.2",
+    "pi_statement": "Able to identify and document system requirements from stake- holders."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.5",
+    "competency": "Demonstrate an ability to define a complex/ open-ended problem in engineering terms",
+    "pi_no": "3.5.3",
+    "pi_statement": "Able to review state-of-the-art literature to synthesize system requirements"
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.5",
+    "competency": "Demonstrate an ability to define a complex/ open-ended problem in engineering terms",
+    "pi_no": "3.5.4",
+    "pi_statement": "Able to choose appropriate quality attributes as defined by ISO/IEC/IEEE standard."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.5",
+    "competency": "Demonstrate an ability to define a complex/ open-ended problem in engineering terms",
+    "pi_no": "3.5.5",
+    "pi_statement": "Explore and synthesize system requirements from larger social and professional concerns."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.5",
+    "competency": "Demonstrate an ability to define a complex/ open-ended problem in engineering terms",
+    "pi_no": "3.5.6",
+    "pi_statement": "Able to develop software requirement specifications (SRS)."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.6",
+    "competency": "Demonstrate an ability to generate a diverse set of alternative design solutions",
+    "pi_no": "3.6.1",
+    "pi_statement": "Able to explore design alternatives"
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.6",
+    "competency": "Demonstrate an ability to generate a diverse set of alternative design solutions",
+    "pi_no": "3.6.2",
+    "pi_statement": "Able to produce a variety of potential design solutions suited to meet functional requirements."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.6",
+    "competency": "Demonstrate an ability to generate a diverse set of alternative design solutions",
+    "pi_no": "3.6.3",
+    "pi_statement": "Identify suitable non-functional requirements for evaluation of alternate design solutions."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.7",
+    "competency": "Demonstrate an ability to select optimal design scheme for further development",
+    "pi_no": "3.7.1",
+    "pi_statement": "Able to perform systematic evaluation of the degree to which several design concepts meet the criteria"
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.7",
+    "competency": "Demonstrate an ability to select optimal design scheme for further development",
+    "pi_no": "3.7.2",
+    "pi_statement": "Consult with domain experts and stakeholders to select candidate engineering design solution for further development"
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.8",
+    "competency": "Demonstrate an ability to advance an engineering design to defined end state",
+    "pi_no": "3.8.1",
+    "pi_statement": "Able to refine architecture design into a detailed design within the existing constraints."
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.8",
+    "competency": "Demonstrate an ability to advance an engineering design to defined end state",
+    "pi_no": "3.8.2",
+    "pi_statement": "Able to implement and integrate the modules"
+  },
+  {
+    "po_id": "PO3",
+    "po_statement": "PO 3: Design/Development of Solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for public health and safety, and cultural, societal, and environmental considerations.",
+    "c_no": "3.8",
+    "competency": "Demonstrate an ability to advance an engineering design to defined end state",
+    "pi_no": "3.8.3",
+    "pi_statement": "Able to verify the functionalities and validate the design."
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.4",
+    "competency": "Demonstrate an ability to conduct investigations of technical issues consistent with their level of knowledge and understanding",
+    "pi_no": "4.4.1",
+    "pi_statement": "Define a problem for purposes of investigation, its scope and importance"
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.4",
+    "competency": "Demonstrate an ability to conduct investigations of technical issues consistent with their level of knowledge and understanding",
+    "pi_no": "4.4.2",
+    "pi_statement": "Able to choose appropriate procedure / algorithm, dataset and test cases."
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.4",
+    "competency": "Demonstrate an ability to conduct investigations of technical issues consistent with their level of knowledge and understanding",
+    "pi_no": "4.4.3",
+    "pi_statement": "Able to choose appropriate hardware / software tools to conduct the experiment."
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.5",
+    "competency": "Demonstrate an ability to design experiments to solve open-ended problems",
+    "pi_no": "4.5.1",
+    "pi_statement": "Design and develop appropriate procedures/methodologies based on the study objectives."
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.1",
+    "pi_statement": "Use appropriate procedures, tools and techniques to collect and analyze data"
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.2",
+    "pi_statement": "Critically analyze data for trends and correlations, stating possible errors and limitations"
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.3",
+    "pi_statement": "Represent data (in tabular and/or graphical forms) so as to facilitate analysis and explanation of the data, and drawing of conclusions."
+  },
+  {
+    "po_id": "PO4",
+    "po_statement": "PO 4: Conduct investigations of complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.4",
+    "pi_statement": "Synthesize information and knowledge about the problem from the raw data to reach appropriate conclusions"
+  },
+  {
+    "po_id": "PO5",
+    "po_statement": "PO 5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.",
+    "c_no": "5.4",
+    "competency": "Demonstrate an ability to identify/create modern engineering tools, techniques and resources",
+    "pi_no": "5.4.1",
+    "pi_statement": "Identify modern engineering tools, techniques and resources for engineering activities"
+  },
+  {
+    "po_id": "PO5",
+    "po_statement": "PO 5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.",
+    "c_no": "5.4",
+    "competency": "Demonstrate an ability to identify/create modern engineering tools, techniques and resources",
+    "pi_no": "5.4.2",
+    "pi_statement": "Create/adapt/modify/extend tools and techniques to solve engineering problems"
+  },
+  {
+    "po_id": "PO5",
+    "po_statement": "PO 5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.",
+    "c_no": "5.5",
+    "competency": "Demonstrate an ability to select and apply discipline-specific tools, techniques and resources",
+    "pi_no": "5.5.1",
+    "pi_statement": "Identify the strengths and limitations of tools for (i) acquiring information, (ii) modeling and simulating, (iii) monitoring system performance, and (iv) creating engineering designs."
+  },
+  {
+    "po_id": "PO5",
+    "po_statement": "PO 5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.",
+    "c_no": "5.5",
+    "competency": "Demonstrate an ability to select and apply discipline-specific tools, techniques and resources",
+    "pi_no": "5.5.2",
+    "pi_statement": "Demonstrate proficiency in using discipline-specific tools"
+  },
+  {
+    "po_id": "PO5",
+    "po_statement": "PO 5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.",
+    "c_no": "5.6",
+    "competency": "Demonstrate an ability to evaluate the suitability and limitations of tools used to solve an engineering problem",
+    "pi_no": "5.6.1",
+    "pi_statement": "Discuss limitations and validate tools, techniques and resources"
+  },
+  {
+    "po_id": "PO5",
+    "po_statement": "PO 5: Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.",
+    "c_no": "5.6",
+    "competency": "Demonstrate an ability to evaluate the suitability and limitations of tools used to solve an engineering problem",
+    "pi_no": "5.6.2",
+    "pi_statement": "Verify the credibility of results from tool use with reference to the accuracy and limitations, and the assumptions inherent in their use"
+  },
+  {
+    "po_id": "PO6",
+    "po_statement": "PO 6: The engineer and society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal, and cultural issues and the consequent responsibilities relevant to the professional engineering practice.",
+    "c_no": "6.3",
+    "competency": "Demonstrate an ability to describe engineering roles in a broader context, e.g. pertaining to the environment, health, safety, legal and public welfare",
+    "pi_no": "6.3.1",
+    "pi_statement": "Identify and describe various engineering roles; particularly as pertains to protection of the public and public interest at the global, regional and local level"
+  },
+  {
+    "po_id": "PO6",
+    "po_statement": "PO 6: The engineer and society: Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal, and cultural issues and the consequent responsibilities relevant to the professional engineering practice.",
+    "c_no": "6.4",
+    "competency": "Demonstrate an understanding of professional engineering regulations, legislation and standards",
+    "pi_no": "6.4.1",
+    "pi_statement": "Interpret legislation, regulations, codes, and standards relevant to your discipline and explain its contribution to the protection of the public"
+  },
+  {
+    "po_id": "PO7",
+    "po_statement": "PO 7: Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and the need for sustainable development.",
+    "c_no": "7.3",
+    "competency": "Demonstrate an understanding of the impact of engineering and industrial practices on social, environmental and in economic contexts",
+    "pi_no": "7.3.1",
+    "pi_statement": "Identify risks/impacts in the life-cycle of an engineering product or activity"
+  },
+  {
+    "po_id": "PO7",
+    "po_statement": "PO 7: Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and the need for sustainable development.",
+    "c_no": "7.3",
+    "competency": "Demonstrate an understanding of the impact of engineering and industrial practices on social, environmental and in economic contexts",
+    "pi_no": "7.3.2",
+    "pi_statement": "Understand the relationship between the technical, socio-economic and environmental dimensions of sustainability"
+  },
+  {
+    "po_id": "PO7",
+    "po_statement": "PO 7: Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and the need for sustainable development.",
+    "c_no": "7.4",
+    "competency": "Demonstrate an ability to apply principles of sustainable design and development",
+    "pi_no": "7.4.1",
+    "pi_statement": "Describe management techniques for sustainable development"
+  },
+  {
+    "po_id": "PO7",
+    "po_statement": "PO 7: Environment and sustainability: Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and the need for sustainable development.",
+    "c_no": "7.4",
+    "competency": "Demonstrate an ability to apply principles of sustainable design and development",
+    "pi_no": "7.4.2",
+    "pi_statement": "Apply principles of preventive engineering and sustainable development to an engineering activity or product relevant to the discipline"
+  },
+  {
+    "po_id": "PO8",
+    "po_statement": "PO 8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.",
+    "c_no": "8.3",
+    "competency": "Demonstrate an ability to recognize ethical dilemmas",
+    "pi_no": "8.3.1",
+    "pi_statement": "Identify situations of unethical professional conduct and propose ethical alternatives"
+  },
+  {
+    "po_id": "PO8",
+    "po_statement": "PO 8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.",
+    "c_no": "8.4",
+    "competency": "Demonstrate an ability to apply the Code of Ethics",
+    "pi_no": "8.4.1",
+    "pi_statement": "Identify tenets of the ASME professional code of ethics"
+  },
+  {
+    "po_id": "PO8",
+    "po_statement": "PO 8: Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.",
+    "c_no": "8.4",
+    "competency": "Demonstrate an ability to apply the Code of Ethics",
+    "pi_no": "8.4.2",
+    "pi_statement": "Examine and apply moral & ethical principles to known case studies"
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.4",
+    "competency": "Demonstrate an ability to form a team and define a role for each member",
+    "pi_no": "9.4.1",
+    "pi_statement": "Recognize a variety of working and learning preferences; appreciate the value of diversity on a team"
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.4",
+    "competency": "Demonstrate an ability to form a team and define a role for each member",
+    "pi_no": "9.4.2",
+    "pi_statement": "Implement the norms of practice (e.g. rules, roles, charters, agendas, etc.) of effective team work, to accomplish a goal."
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.5",
+    "competency": "Demonstrate effective individual and team operations-- communication, problem-solving, conflict resolution and leadership skills",
+    "pi_no": "9.5.1",
+    "pi_statement": "Demonstrate effective communication, problem-solving, conflict resolution and leadership skills"
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.5",
+    "competency": "Demonstrate effective individual and team operations-- communication, problem-solving, conflict resolution and leadership skills",
+    "pi_no": "9.5.2",
+    "pi_statement": "Treat other team members respectfully"
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.5",
+    "competency": "Demonstrate effective individual and team operations-- communication, problem-solving, conflict resolution and leadership skills",
+    "pi_no": "9.5.3",
+    "pi_statement": "Listen to other members"
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.5",
+    "competency": "Demonstrate effective individual and team operations-- communication, problem-solving, conflict resolution and leadership skills",
+    "pi_no": "9.5.4",
+    "pi_statement": "Maintain composure in difficult situations"
+  },
+  {
+    "po_id": "PO9",
+    "po_statement": "PO 9: Individual and team work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings",
+    "c_no": "9.6",
+    "competency": "Demonstrate success in a team-based project",
+    "pi_no": "9.6.1",
+    "pi_statement": "Present results as a team, with smooth integration of contributions from all individual efforts"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.4",
+    "competency": "Demonstrate an ability to comprehend technical literature and document project work",
+    "pi_no": "10.4.1",
+    "pi_statement": "Read, understand and interpret technical and non-technical information"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.4",
+    "competency": "Demonstrate an ability to comprehend technical literature and document project work",
+    "pi_no": "10.4.2",
+    "pi_statement": "Produce clear, well-constructed, and well-supported written engineering documents"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.4",
+    "competency": "Demonstrate an ability to comprehend technical literature and document project work",
+    "pi_no": "10.4.3",
+    "pi_statement": "Create flow in a document or presentation - a logical progression of ideas so that the main point is clear"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.5",
+    "competency": "Demonstrate competence in listening, speaking, and presentation",
+    "pi_no": "10.5.1",
+    "pi_statement": "Listen to and comprehend information, instructions, and viewpoints of others"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.5",
+    "competency": "Demonstrate competence in listening, speaking, and presentation",
+    "pi_no": "10.5.2",
+    "pi_statement": "Deliver effective oral presentations to technical and non-technical audiences"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.6",
+    "competency": "Demonstrate the ability to integrate different modes of communication",
+    "pi_no": "10.6.1",
+    "pi_statement": "Create engineering-standard figures, reports and drawings to complement writing and presentations"
+  },
+  {
+    "po_id": "PO10",
+    "po_statement": "PO 10: Communication: Communicate effectively on complex engineering activities with the engineering community and with the society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions",
+    "c_no": "10.6",
+    "competency": "Demonstrate the ability to integrate different modes of communication",
+    "pi_no": "10.6.2",
+    "pi_statement": "Use a variety of media effectively to convey a message in a document or a presentation"
+  },
+  {
+    "po_id": "PO11",
+    "po_statement": "PO 11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+    "c_no": "11.4",
+    "competency": "Demonstrate an ability to evaluate the economic and financial performance of an engineering activity",
+    "pi_no": "11.4.1",
+    "pi_statement": "Describe various economic and financial costs/benefits of an engineering activity"
+  },
+  {
+    "po_id": "PO11",
+    "po_statement": "PO 11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+    "c_no": "11.4",
+    "competency": "Demonstrate an ability to evaluate the economic and financial performance of an engineering activity",
+    "pi_no": "11.4.2",
+    "pi_statement": "Analyze different forms of financial statements to evaluate the financial status of an engineering project"
+  },
+  {
+    "po_id": "PO11",
+    "po_statement": "PO 11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+    "c_no": "11.5",
+    "competency": "Demonstrate an ability to compare and contrast the costs/benefits of alternate proposals for an engineering activity",
+    "pi_no": "11.5.1",
+    "pi_statement": "Analyze and select the most appropriate proposal based on economic and financial considerations."
+  },
+  {
+    "po_id": "PO11",
+    "po_statement": "PO 11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+    "c_no": "11.6",
+    "competency": "Demonstrate an ability to plan/manage an engineering activity within time and budget constraints",
+    "pi_no": "11.6.1",
+    "pi_statement": "Identify the tasks required to complete an engineering activity, and the resources required to complete the tasks."
+  },
+  {
+    "po_id": "PO11",
+    "po_statement": "PO 11: Project management and finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.",
+    "c_no": "11.6",
+    "competency": "Demonstrate an ability to plan/manage an engineering activity within time and budget constraints",
+    "pi_no": "11.6.2",
+    "pi_statement": "Use project management tools to schedule an engineering project, so it is completed on time and on budget."
+  },
+  {
+    "po_id": "PO12",
+    "po_statement": "PO 12: Life-long learning: Recognise the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+    "c_no": "12.4",
+    "competency": "Demonstrate an ability to identify gaps in knowledge and a strategy to close these gaps",
+    "pi_no": "12.4.1",
+    "pi_statement": "Describe the rationale for the requirement for continuing professional development"
+  },
+  {
+    "po_id": "PO12",
+    "po_statement": "PO 12: Life-long learning: Recognise the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+    "c_no": "12.4",
+    "competency": "Demonstrate an ability to identify gaps in knowledge and a strategy to close these gaps",
+    "pi_no": "12.4.2",
+    "pi_statement": "Identify deficiencies or gaps in knowledge and demonstrate an ability to source information to close this gap"
+  },
+  {
+    "po_id": "PO12",
+    "po_statement": "PO 12: Life-long learning: Recognise the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+    "c_no": "12.5",
+    "competency": "Demonstrate an ability to identify changing trends in engineering knowledge and practice",
+    "pi_no": "12.5.1",
+    "pi_statement": "Identify historic points of technological advance in engineering that required practitioners to seek education in order to stay current"
+  },
+  {
+    "po_id": "PO12",
+    "po_statement": "PO 12: Life-long learning: Recognise the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+    "c_no": "12.5",
+    "competency": "Demonstrate an ability to identify changing trends in engineering knowledge and practice",
+    "pi_no": "12.5.2",
+    "pi_statement": "Recognize the need and be able to clearly explain why it is vitally important to keep current regarding new developments in your field"
+  },
+  {
+    "po_id": "PO12",
+    "po_statement": "PO 12: Life-long learning: Recognise the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+    "c_no": "12.6",
+    "competency": "Demonstrate an ability to identify and access sources for new information",
+    "pi_no": "12.6.1",
+    "pi_statement": "Source and comprehend technical literature and other credible sources of information"
+  },
+  {
+    "po_id": "PO12",
+    "po_statement": "PO 12: Life-long learning: Recognise the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.",
+    "c_no": "12.6",
+    "competency": "Demonstrate an ability to identify and access sources for new information",
+    "pi_no": "12.6.2",
+    "pi_statement": "Analyze sourced technical and popular information for feasibility, viability, sustainability, etc."
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "1.7",
+    "competency": "Demonstrate competence in specialized engineering knowledge to the program",
+    "pi_no": "1.7.1",
+    "pi_statement": "Apply theory and principles of computer science and engineering to solve an engineering problem"
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.1",
+    "pi_statement": "Applies engineering mathematics to implement the solution."
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.2",
+    "pi_statement": "Analyze and interpret the results using contemporary tools."
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.3",
+    "pi_statement": "Identify the limitations of the solution and sources/causes."
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "2.8",
+    "competency": "Demonstrate an ability to execute a solution process and analyze results",
+    "pi_no": "2.8.4",
+    "pi_statement": "Arrive at conclusions with respect to the objectives."
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "3.7",
+    "competency": "Demonstrate an ability to select optimal design scheme for further development",
+    "pi_no": "3.7.1",
+    "pi_statement": "Able to perform systematic evaluation of the degree to which several design concepts meet the criteria."
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "3.7",
+    "competency": "Demonstrate an ability to select optimal design scheme for further development",
+    "pi_no": "3.7.2",
+    "pi_statement": "Consult with domain experts and stakeholders to select candidate engineering design solution for further development"
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.1",
+    "pi_statement": "Use appropriate procedures, tools and techniques to collect and analyze data"
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.2",
+    "pi_statement": "Critically analyze data for trends and correlations, stating possible errors and limitations"
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.3",
+    "pi_statement": "Represent data (in tabular and/or graphical forms) so as to facilitate analysis and explanation of the data, and drawing of conclusions"
+  },
+  {
+    "po_id": "PSO1",
+    "po_statement": "PSO-1: Students will be able to apply the knowledge of Information Technology to Define, Analyze, Design, Test, and Integrate subsystems to provide domain-specific IT solutions for real-world problems.",
+    "c_no": "4.6",
+    "competency": "Demonstrate an ability to analyze data and reach a valid conclusion",
+    "pi_no": "4.6.4",
+    "pi_statement": "Synthesize information and knowledge about the problem from the raw data to reach appropriate conclusions"
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "5.5",
+    "competency": "Demonstrate an ability to select and apply discipline-specific tools, techniques and resources",
+    "pi_no": "5.5.1",
+    "pi_statement": "Identify the strengths and limitations of tools for (i) acquiring information, (ii) modeling and simulating, (iii) monitoring system performance, and (iv) creating engineering designs."
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "5.5",
+    "competency": "Demonstrate an ability to select and apply discipline-specific tools, techniques and resources",
+    "pi_no": "5.5.2",
+    "pi_statement": "Demonstrate proficiency in using discipline-specific tools"
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "5.6",
+    "competency": "Demonstrate an ability to evaluate the suitability and limitations of tools used to solve an engineering problem",
+    "pi_no": "5.6.1",
+    "pi_statement": "Discuss limitations and validate tools, techniques and resources"
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "5.6",
+    "competency": "Demonstrate an ability to evaluate the suitability and limitations of tools used to solve an engineering problem",
+    "pi_no": "5.6.2",
+    "pi_statement": "Verify the credibility of results from tool use with reference to the accuracy and limitations, and the assumptions inherent in their use."
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "12.5",
+    "competency": "Demonstrate an ability to identify changing trends in engineering knowledge and practice",
+    "pi_no": "12.5.1",
+    "pi_statement": "Identify historic points of technological advance in engineering that required practitioners to seek education in order to stay current"
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "12.5",
+    "competency": "Demonstrate an ability to identify changing trends in engineering knowledge and practice",
+    "pi_no": "12.5.2",
+    "pi_statement": "Recognize the need and be able to clearly explain why it is vitally important to keep current regarding new developments in your field"
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "12.6",
+    "competency": "Demonstrate an ability to identify and access sources for new information",
+    "pi_no": "12.6.1",
+    "pi_statement": "Source and comprehend technical literature and other credible sources of information"
+  },
+  {
+    "po_id": "PSO2",
+    "po_statement": "PSO-2: Students will be able to apply innovative tools and techniques in the field of Information Security, Data Analytics, Artificial Intelligence, Cloud Computing, and Information Retrieval.",
+    "c_no": "12.6",
+    "competency": "Demonstrate an ability to identify and access sources for new information",
+    "pi_no": "12.6.2",
+    "pi_statement": "Analyze sourced technical and popular information for feasibility, viability, sustainability, etc."
+  }
+]
